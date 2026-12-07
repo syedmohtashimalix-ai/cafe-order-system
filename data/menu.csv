@@ -1,0 +1,14 @@
+code,name,category,price,available
+D01,Espresso,Drinks,2.20,yes
+D02,Cappuccino,Drinks,3.40,yes
+D03,Flat White,Drinks,3.60,yes
+D04,Latte Macchiato,Drinks,3.80,yes
+D05,Fresh Orange Juice,Drinks,4.20,yes
+D06,Iced Tea,Drinks,3.00,no
+F01,Butter Croissant,Food,2.50,yes
+F02,Cheese Toastie,Food,5.90,yes
+F03,Avocado Bagel,Food,6.80,yes
+F04,Soup of the Day,Food,5.50,yes
+S01,Carrot Cake,Sweets,4.20,yes
+S02,Chocolate Brownie,Sweets,3.50,yes
+S03,Blueberry Muffin,Sweets,3.20,yes
