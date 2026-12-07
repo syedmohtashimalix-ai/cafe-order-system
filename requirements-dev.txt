@@ -1,0 +1,3 @@
+# Only needed for the style check. The program itself uses the
+# standard library and needs nothing installed.
+flake8

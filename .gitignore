@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Receipts are created when the program runs
+receipts/
+
+# Temporary file used while a CSV file is being replaced
+*.tmp
+
+# Editor settings
+.vscode/
+.idea/
